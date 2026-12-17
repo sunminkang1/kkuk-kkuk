@@ -1,0 +1,77 @@
+/* 꾹꾹 KKUK KKUK — generated from tokens.json */
+:root, [data-theme="light"] {
+  --lime-500: #e5ff3a;
+  --lime-400: #e8ff5c;
+  --gray-0: #ffffff;
+  --gray-1: #f3f3f3;
+  --gray-2: #dadada;
+  --gray-3: #b5b5b5;
+  --gray-3-5: #9b9b9b;
+  --gray-4: #727272;
+  --gray-5: #3a3a3a;
+  --gray-6: #232323;
+  --gray-7: #131313;
+  --black: #000000;
+  --right: #22a343;
+  --right-13: #34c75921;
+  --right-15: #34c75926;
+  --wrong: #ba1b23;
+  --wrong-13: #da1e2821;
+  --warning: #d97706;
+  --warning-13: #f59e0b21;
+  --w-90: #ffffffe6;
+  --w-80: #ffffffcc;
+  --w-70: #ffffffb3;
+  --w-60: #ffffff99;
+  --w-50: #ffffff80;
+  --w-40: #ffffff66;
+  --w-30: #ffffff4d;
+  --w-20: #ffffff33;
+  --w-10: #ffffff1a;
+  --b-90: #000000e6;
+  --b-80: #000000cc;
+  --b-70: #000000b3;
+  --b-60: #00000099;
+  --b-50: #00000080;
+  --b-40: #00000066;
+  --b-30: #0000004d;
+  --b-20: #00000033;
+  --b-10: #0000001a;
+  --shadow-box: 0px 1px 8px 0px #0000001a;
+  --shadow-card: 0px 2px 2.5px 0px #0000001a;
+  --shadow-button: 0px 0.5px 2px 0px #0000001a;
+  --shadow-chip: 0px 0.5px 3px 0px #0000001a;
+  --shadow-knob: 0px 0.5px 2.5px 0px #0000001a;
+  --shadow-knob-on: 0px 0.5px 2.5px 0px #00000040;
+}
+:root {
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-14: 14px;
+  --space-20: 20px;
+  --space-25: 25px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-11: 11px;
+  --radius-12: 12px;
+  --radius-20: 20px;
+  --radius-25: 25px;
+  --radius-30: 30px;
+  --radius-40: 40px;
+  --radius-50: 50px;
+  --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+.head-2-b { font-family: var(--font-sans); font-size: 19px; font-weight: 700; }
+.head-2-m { font-family: var(--font-sans); font-size: 19px; font-weight: 500; }
+.head-3-b { font-family: var(--font-sans); font-size: 16.4px; font-weight: 700; }
+.head-3-m { font-family: var(--font-sans); font-size: 16.4px; font-weight: 500; }
+.head-5-m { font-family: var(--font-sans); font-size: 15px; font-weight: 500; }
+.head-6-b { font-family: var(--font-sans); font-size: 14px; font-weight: 700; }
+.head-6-m { font-family: var(--font-sans); font-size: 14px; font-weight: 500; }
+.head-6-r { font-family: var(--font-sans); font-size: 14px; font-weight: 400; }
+.body-m { font-family: var(--font-sans); font-size: 12.8px; font-weight: 500; }
+.body-r { font-family: var(--font-sans); font-size: 12.8px; font-weight: 400; }
+.caption { font-family: var(--font-sans); font-size: 11px; font-weight: 400; }
